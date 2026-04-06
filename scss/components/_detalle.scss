@@ -1,0 +1,13 @@
+#detalle {
+  .list-group-item {
+    padding: 1.2rem 1.25rem;
+    font-size: 1.15rem;
+    border-color: #e9ecef;
+    
+    // Anidamiento para la temperatura
+    .badge {
+      font-size: 1rem;
+      padding: 0.5em 0.8em;
+    }
+  }
+}

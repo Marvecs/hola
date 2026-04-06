@@ -1,0 +1,9 @@
+@import 'base/variables';
+@import 'layout/layout';
+@import 'components/place-card';
+@import 'components/detalle'; // 
+
+body {
+  font-family: $main-font;
+  background-color: $bg-light;
+}

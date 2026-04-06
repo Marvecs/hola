@@ -1,0 +1,52 @@
+@charset "UTF-8";
+.weather-app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+.weather-app__content {
+  flex: 1;
+  padding: 2rem 0;
+}
+.weather-app__header {
+  background-color: #198754;
+}
+.weather-app__footer {
+  background-color: #f8f9fa;
+  border-top: 1px solid #dee2e6;
+}
+
+.place-card {
+  border-radius: 15px;
+  border: 1px solid #dee2e6;
+  background-color: white;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  height: 100%; /* Para que todas las cards midan lo mismo */
+}
+.place-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15);
+}
+.place-card__img {
+  max-height: 100px; /* Esto arreglará las imágenes gigantes */
+  -o-object-fit: contain;
+     object-fit: contain;
+}
+.place-card__name {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #198754;
+  margin-top: 1rem;
+}
+.place-card__temp {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #212529;
+  margin-bottom: 0;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background-color: #f8f9fa;
+}/*# sourceMappingURL=main.css.map */
